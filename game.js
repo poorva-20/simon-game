@@ -129,4 +129,5 @@ function startOver(){
     reverseMode=false;
     mode="single";
     currentPlayer=1;
+    $("#start-screen").show();
 }
