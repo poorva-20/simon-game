@@ -83,11 +83,11 @@ function animatePress(currentColour){
 }
 
 
-$(document).keydown(function() {
-  if (started===false){
-    $("#level-title").text("Choose a mode to start");
-  }
-});
+// $(document).keydown(function() {
+//   if (started===false){
+//     $("#level-title").text("Choose a mode to start");
+//   }
+// });
 
 function checkAnswer(currentIndex){
 
@@ -122,12 +122,14 @@ function checkAnswer(currentIndex){
    
 }
 
-function startOver(){
-    level=0;
-    gamePattern=[];
-    started=false;
-    reverseMode=false;
-    mode="single";
-    currentPlayer=1;
+function startOver() {
+    level = 0;
+    gamePattern = [];
+    userClickedPattern = [];
+    started = false;
+    reverseMode = false;
+    mode = "single";
+    $("#level-title").text("Press A Key to Start");
     $("#start-screen").show();
 }
+
